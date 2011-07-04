@@ -12,6 +12,7 @@ FPA is a standalone, single PHP script, as such there is no real "installation" 
 
 5) open your chosen web-browser and in the address/url box,  
 > type http://www.<your-domain-name>.com<.tld>/<optional-2nd-level-folder>/fpa.php  
+
  **_Example:_** if Joomla! is installed in your web-root folder :  
 > http://www.<your-domain-name>.com/fpa.php  
  **_Example:_** if Joomla! is installed in a sub-directory named "cms" :  
