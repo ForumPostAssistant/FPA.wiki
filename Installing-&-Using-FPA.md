@@ -18,6 +18,7 @@ Forum Post Assistant (FPA) is a standalone, single PHP script, as such there is 
 7) Run the script through your chosen web-browser by entering: http://www.mysite.com/fpa-xx.php substitute your domain for www.mysite.com and substitute the language version you downloaded for the xx. See examples below.
 
 **Examples:**
+
 Joomla! is installed in your web-root folder and you installed the English version of the FPA script: 
 Upload the fpa-en.php script to: <your-domain-name.com>/public_html/
 To run the script:  http://www.<your-domain-name>.com/fpa-en.php 
