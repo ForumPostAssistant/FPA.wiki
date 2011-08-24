@@ -1,8 +1,8 @@
 Forum Post Assistant (FPA) is a standalone, single PHP script, as such there is no real "installation" required, and is not part of the Joomla! CMS or Framework, thus does not actually require Joomla! to be installed to run.
 
 **## INSTALLATION**
-1) download the "Forum Post Assistant" utility package to your own computer > [FPA Latest Released Version]([[https://github.com/ForumPostAssistant/FPA/archives/masterPublic]])
- - choose the prepackaged file-set or click on the .tar.gz or .zip buttons)
+1) download the "Forum Post Assistant" utility package to your own computer > [FPA Latest Released Version](https://github.com/ForumPostAssistant/FPA/archives/masterPublic)
+ - click on the .tar.gz or .zip button to download the package file to your computer
 - the download package contains the fpa-xx.php script (where xx is the language version you have chosen to download), and a documentation directory containing a README file, and a detailed documentation file in pdf format 
 
 2) Uncompress the downloaded package file on your own computer (using WinZip or a native decompression tool)
