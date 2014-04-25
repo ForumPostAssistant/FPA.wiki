@@ -16,14 +16,5 @@ Forum Post Assistant (FPA) is a standalone, single PHP script, as such there is 
 
 6) Using your favorite FTP ("File Transfer Protocol" Client) upload the fpa-xx.php script (replace xx with the language version you downloaded) file to your Joomla! "/" folder (where the configuration.php and index.php files are) or your hosting web "/" if you have not yet installed Joomla! and just want to run pre-installation routines.
  
-7) Run the script through your chosen web-browser by entering: http://www.mysite.com/fpa-xx.php substitute your domain for www.mysite.com and substitute the language version you downloaded for the xx. See examples below.
+7) Run the script through your chosen web-browser by entering: http://www.mysite.com/fpa-xx.php substitute your domain for www.mysite.com and substitute the language version you downloaded for the xx. 
 
-**Examples:**
-
-Joomla! is installed in your web-root folder and you installed the English version of the FPA script: 
-Upload the fpa-en.php script to: <your-domain-name.com>/public_html/
-To run the script:  http://www.<your-domain-name>.com/fpa-en.php 
-
-Joomla! is installed in a sub-directory named "cms" and you installed the English version of the FPA script:
-Upload the fpa-en.php script to:  <your-domain-name.com>/public_html/cms/ 
-To run the script:  http://www.<your-domain-name>.com/cms/fpa-en.php
